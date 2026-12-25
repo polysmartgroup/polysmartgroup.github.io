@@ -18,4 +18,6 @@ profile:
     align: left
     image: haoqian-v2.jpg
     email: duhaoqian879@gamil.com
+    scholar: https://scholar.google.com/citations?user=NosnBi8AAAAJ&hl=en
+    website: https://duhaoqian.me/
 ---
